@@ -33,8 +33,6 @@ export const loadProjects = () => {
       throw new Error('Data is not an array or it is empty');
     }
 
-    projectManager.clearProjects();
-
     data.forEach((projectData) => {
       const project = new Project(projectData.name, projectData.description);
       projectData.projectTasks?.forEach((taskData) => {
