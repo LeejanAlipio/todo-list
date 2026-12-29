@@ -17,6 +17,12 @@ A simple task management app built with vanilla JavaScript and Webpack as part o
 - HTML Webpack Plugin
 - CSS
 
+## What I've Learned
+- Better code organization with objects and modules.
+- Saving data for persistence in `localStorage` API.
+- Object-oriented programming (Encapsulation, Abstraction, Polymorphism, Inheritance).
+- SOLID principles
+
 ## Notes
 - Project data is saved in browser local storage, so it remains available on refresh.
 - The app is designed as a small front-end practice project and can be expanded with features like filtering, drag-and-drop, or due-date reminders.
